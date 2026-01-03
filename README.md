@@ -2,6 +2,9 @@
 
 A comprehensive educational resource management system for universities and academic institutions.
 
+## 📖 Course Documentation
+For the full technical report and academic documentation (covering LO1-LO4, UI designs, and test plans), please refer to [DOCUMENTATION.md](DOCUMENTATION.md).
+
 ## 🚀 Quick Start
 
 ### Prerequisites
